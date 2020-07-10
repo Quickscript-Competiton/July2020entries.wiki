@@ -4,3 +4,4 @@ DO NOT EDIT
 * [robopat](https://gist.githubusercontent.com/Lambduli/7cf58c8d9cb3db2065ea70d7015d8428/raw)
 * [rot13](https://gist.github.com/Karrq/24617dd24ff63b047211444b49099956/raw)
 * [letterfall](https://gist.githubusercontent.com/Metaxal/4449e059959da9f344f83c7e628ad9af/raw)
+* [eyes](https://gist.githubusercontent.com/spdegabrielle/3494778c65cf4274d781543cbb48fa2e/raw/eyes.rkt)
