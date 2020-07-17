@@ -7,3 +7,4 @@ DO NOT EDIT
 * [eyes](https://gist.githubusercontent.com/spdegabrielle/3494778c65cf4274d781543cbb48fa2e/raw/eyes.rkt)
 * [racket-news](https://gist.github.com/spdegabrielle/ec5b3759654c5f1a1656c477062700f0/raw)
 * [show-highlighted](https://gist.githubusercontent.com/smtuttle/cb661cd59cb3aa0e21cc92d64e1a32d3/raw)
+* [defines](https://gist.githubusercontent.com/Metaxal/f059eb00a21be1bd377aee01f01feb8c/raw)
