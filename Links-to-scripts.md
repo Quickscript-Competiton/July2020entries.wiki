@@ -8,3 +8,5 @@ DO NOT EDIT
 * [racket-news](https://gist.github.com/spdegabrielle/ec5b3759654c5f1a1656c477062700f0/raw)
 * [show-highlighted](https://gist.githubusercontent.com/smtuttle/cb661cd59cb3aa0e21cc92d64e1a32d3/raw)
 * [defines](https://gist.githubusercontent.com/Metaxal/f059eb00a21be1bd377aee01f01feb8c/raw)
+* [cve-search](https://gist.githubusercontent.com/robertpostill/a268e0439be8226662474ce46c279d75/raw)
+* [design-recipe-template](https://gist.githubusercontent.com/smtuttle/8464a8c887ea89c6e5f0ebfd8e4ae6ae/raw)
