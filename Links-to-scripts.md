@@ -10,3 +10,4 @@ DO NOT EDIT
 * [defines](https://gist.githubusercontent.com/Metaxal/f059eb00a21be1bd377aee01f01feb8c/raw)
 * [cve-search](https://gist.githubusercontent.com/robertpostill/a268e0439be8226662474ce46c279d75/raw)
 * [design-recipe-template](https://gist.githubusercontent.com/smtuttle/8464a8c887ea89c6e5f0ebfd8e4ae6ae/raw)
+* [colorscheme2package](https://gist.githubusercontent.com/soapdog/8e660225178962cf09a95279f7408861/raw)
