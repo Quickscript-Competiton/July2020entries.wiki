@@ -11,8 +11,9 @@ DO NOT EDIT
 * [cve-search](https://gist.githubusercontent.com/robertpostill/a268e0439be8226662474ce46c279d75/raw)
 * [design-recipe-template](https://gist.githubusercontent.com/smtuttle/8464a8c887ea89c6e5f0ebfd8e4ae6ae/raw)
 * [colorscheme2package](https://gist.githubusercontent.com/soapdog/8e660225178962cf09a95279f7408861/raw)
+* Skip [open-recent](https://gist.github.com/Metaxal/0bbd874891442aad78fbd0c08a329cd9/raw): Requires `search-list-box`
 * [copy-selection-as-html](https://gist.github.com/soapdog/74b0903b2e96aea1e60425154fd2b97e/raw)
 * [visit-url](https://gist.githubusercontent.com/rfindler/ee4e4c2f04e01c162fd234579efdf95c/raw/visit-url-quickscript.rkt)
 * [fishy-completion](https://raw.githubusercontent.com/sorawee/fishy-completion/master/script.rkt)
 * [sort-lines](https://gist.githubusercontent.com/shriram/5e79c6935849926e2148c5f42a43209f/raw/sort-lines.rkt)
-* [preview-markdown](https://gist.github.com/tfidfwastaken/29ade7eef652665ce20ccd5019a05714/raw)
+* Skip [preview-markdown](https://gist.github.com/tfidfwastaken/29ade7eef652665ce20ccd5019a05714/raw): Requires `markdown`
