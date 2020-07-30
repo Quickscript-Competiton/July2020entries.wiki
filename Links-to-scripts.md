@@ -12,5 +12,6 @@ DO NOT EDIT
 * [design-recipe-template](https://gist.githubusercontent.com/smtuttle/8464a8c887ea89c6e5f0ebfd8e4ae6ae/raw)
 * [colorscheme2package](https://gist.githubusercontent.com/soapdog/8e660225178962cf09a95279f7408861/raw)
 * [copy-selection-as-html](https://gist.github.com/soapdog/74b0903b2e96aea1e60425154fd2b97e/raw)
+* [visit-url](https://gist.githubusercontent.com/rfindler/ee4e4c2f04e01c162fd234579efdf95c/raw/visit-url-quickscript.rkt)
 * [fishy-completion](https://raw.githubusercontent.com/sorawee/fishy-completion/master/script.rkt)
 * [sort-lines](https://gist.githubusercontent.com/shriram/5e79c6935849926e2148c5f42a43209f/raw/sort-lines.rkt)
