@@ -15,3 +15,4 @@ DO NOT EDIT
 * [visit-url](https://gist.githubusercontent.com/rfindler/ee4e4c2f04e01c162fd234579efdf95c/raw/visit-url-quickscript.rkt)
 * [fishy-completion](https://raw.githubusercontent.com/sorawee/fishy-completion/master/script.rkt)
 * [sort-lines](https://gist.githubusercontent.com/shriram/5e79c6935849926e2148c5f42a43209f/raw/sort-lines.rkt)
+* [preview-markdown](https://gist.github.com/tfidfwastaken/29ade7eef652665ce20ccd5019a05714/raw)
