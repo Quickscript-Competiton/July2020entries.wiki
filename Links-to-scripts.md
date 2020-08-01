@@ -17,3 +17,4 @@ DO NOT EDIT
 * [fishy-completion](https://raw.githubusercontent.com/sorawee/fishy-completion/master/script.rkt)
 * [sort-lines](https://gist.githubusercontent.com/shriram/5e79c6935849926e2148c5f42a43209f/raw/sort-lines.rkt)
 * Skip [preview-markdown](https://gist.github.com/tfidfwastaken/29ade7eef652665ce20ccd5019a05714/raw): Requires `markdown`
+* [count-lines](https://gist.github.com/bennn/52713a3c002eba9928f3b7ec256f1dc7/raw)
