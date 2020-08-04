@@ -14,7 +14,7 @@ DO NOT EDIT
 * Skip [open-recent](https://gist.github.com/Metaxal/0bbd874891442aad78fbd0c08a329cd9/raw): Requires `search-list-box`
 * [copy-selection-as-html](https://gist.github.com/soapdog/74b0903b2e96aea1e60425154fd2b97e/raw)
 * [visit-url](https://gist.githubusercontent.com/rfindler/ee4e4c2f04e01c162fd234579efdf95c/raw/visit-url-quickscript.rkt)
-* [fishy-completion](https://raw.githubusercontent.com/sorawee/fishy-completion/master/script.rkt)
+* [fishy-completion](https://raw.githubusercontent.com/sorawee/fishy-completion/master/script-2.rkt)
 * [sort-lines](https://gist.githubusercontent.com/shriram/5e79c6935849926e2148c5f42a43209f/raw/sort-lines.rkt)
 * Skip [preview-markdown](https://gist.github.com/tfidfwastaken/29ade7eef652665ce20ccd5019a05714/raw): Requires `markdown`
 * [count-lines](https://gist.github.com/bennn/52713a3c002eba9928f3b7ec256f1dc7/raw)
