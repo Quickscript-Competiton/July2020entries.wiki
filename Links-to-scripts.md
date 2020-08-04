@@ -19,3 +19,4 @@ DO NOT EDIT
 * Skip [preview-markdown](https://gist.github.com/tfidfwastaken/29ade7eef652665ce20ccd5019a05714/raw): Requires `markdown`
 * [count-lines](https://gist.github.com/bennn/52713a3c002eba9928f3b7ec256f1dc7/raw)
 * [plot-selected-numbers](https://gist.github.com/hasn0life/f58aab2750f9ebc767b79410b8abfca4/raw)
+* [cs111-course-links](https://gist.githubusercontent.com/smtuttle/49cbcf6f3b6448f5da1ccf1ffb607615/raw/cs111-course-links.rkt)
