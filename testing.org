@@ -1,8 +1,8 @@
 |script|menu|keybinding|note|
-|visit-url.rkt||||
-|breakout.rkt||||
-|colorscheme2package.rkt||||
-|copy-selection-as-html.rkt||||
+|visit-url.rkt|✓|✓||
+|breakout.rkt|✓|n/a||
+|colorscheme2package.rkt|✓|n/a||
+|copy-selection-as-html.rkt|✓|n/a||
 |count-lines.rkt||||
 |cs111-course-links.rkt||||
 |cve-search.rkt||||
